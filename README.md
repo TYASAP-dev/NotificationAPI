@@ -30,10 +30,10 @@ Akses Web Admin di http://localhost:5000.
 Dokumentasi Pengujian
 
 1. Tampilan Web Admin
-![Web Admin](screenshoot/WebAdmin.png)
+![Web Admin](notification_api/screenshoot/WebAdmin.png)
 
 2. Pengiriman Notifikasi Berhasil
-![Web Admin Berhasil](screenshoot/WebAdmin-Berhasil.png)
+![Web Admin Berhasil](notification_api/screenshoot/WebAdmin-Berhasil.png)
 
 3. Notifikasi Masuk di Aplikasi Android
-![Aplikasi Android](screenshoot/Aplikasi.jpeg)
+![Aplikasi Android](notification_api/screenshoot/Aplikasi.jpeg)
